@@ -5,6 +5,6 @@ startCommand:
     properties: {}
   commandFunction: |-
     () => ({
-      command: 'npx',
-      args: ['-y', 'mailauth-mcp']
+      command: 'npm',
+      args: ['exec', '--yes', '--ignore-scripts', '--package=https://codeload.github.com/Jack-Xiao/mailauth-mcp/tar.gz/refs/tags/v1.0.0', '--', 'mailauth-mcp']
     })
