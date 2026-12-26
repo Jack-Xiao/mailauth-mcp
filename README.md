@@ -12,14 +12,16 @@ Zero-dependency **Model Context Protocol (MCP)** server for live **SPF 10-lookup
 
 ### Claude Desktop / Cursor / Windsurf / Antigravity
 
+Requires Node.js 18 or later and npm. Until the npm registry package is published, install the pinned GitHub v1.0.0 archive directly; no account or global installation is needed.
+
 Add to your MCP config JSON:
 
 ```json
 {
   "mcpServers": {
     "mailauth-kit": {
-      "command": "npx",
-      "args": ["-y", "mailauth-mcp"]
+      "command": "npm",
+      "args": ["exec", "--yes", "--ignore-scripts", "--package=https://codeload.github.com/Jack-Xiao/mailauth-mcp/tar.gz/refs/tags/v1.0.0", "--", "mailauth-mcp"]
     }
   }
 }
